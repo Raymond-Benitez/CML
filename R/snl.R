@@ -8,7 +8,8 @@
 
 snl <- function(data=NULL,true_dag=NULL,targets,
                 node_names=NULL,lmax=3,tol=0.01,mb_tol=0.05,
-                method="MMPC",test="testIndFisher",verbose = TRUE){
+                method="MMPC",test="testIndFisher",fo_list = NULL,                    
+                full_list = NULL,verbose = TRUE){
   
   if (lmax < 0){
     stop("Invalid lmax value")
@@ -35,7 +36,8 @@ snl <- function(data=NULL,true_dag=NULL,targets,
   mb_num_tests <- 0
   if (is.null(true_dag)){
     # Find Markov Blankets (mbEst.R)
-    result <- getAllMBs(targets,data,mb_tol,lmax,method,test,verbose)
+    result <- getAllMBs(targets,data,mb_tol,lmax,method,test,
+                        fo_list = NULL, full_list = NULL,verbose)
     mbList <- result$mb_list
     nodes_interest <- as.numeric(names(mbList))-1
     mb_num_tests <- result$num_tests
