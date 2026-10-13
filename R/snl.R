@@ -37,7 +37,7 @@ snl <- function(data=NULL,true_dag=NULL,targets,
   if (is.null(true_dag)){
     # Find Markov Blankets (mbEst.R)
     result <- getAllMBs(targets,data,mb_tol,lmax,method,test,
-                        fo_list = NULL, full_list = NULL,verbose)
+                        fo_list, full_list,verbose)
     mbList <- result$mb_list
     nodes_interest <- as.numeric(names(mbList))-1
     mb_num_tests <- result$num_tests
