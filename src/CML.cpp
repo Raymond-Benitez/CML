@@ -1423,7 +1423,7 @@ void CML::run(){
    
    allPCRules();
   
-  addBackBetweenEdges();
+//  addBackBetweenEdges();
   convertFinalGraph();
   
   total_time = total_skeleton_time;

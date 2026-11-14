@@ -412,11 +412,13 @@ constructFinalMBList <- function(params){
 #' @export
 #' If fo_list is specified only, then estimate 2nd order neighbors with fo_list fixed
 #' If full_list specified, we manually enter mb list and do no estimation with MMPC
-getAllMBs <- function(targets,dataset,threshold=0.01,lmax=3,
+getAllMBs <- function(targets,roots=NULL,dataset,threshold=0.01,lmax=3,
                       method="MMPC",test="testIndFisher",
                       fo_list=NULL, full_list = NULL,
                       verbose=TRUE){
   start <- Sys.time()
+  #combine target nodes and root nodes for now
+  targets <- c(targets,roots)
   # Ensure target vector is without duplicates
   targets <- checkUniqueTargets(targets)
   params <- createParamList(targets,dataset,threshold,lmax,method,test,

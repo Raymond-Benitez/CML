@@ -7,7 +7,7 @@
 class Graph {
 public:
   // Constructors
-  Graph(size_t nodes,bool verbose=false); // tested
+  Graph(size_t nodes, bool verbose=false); // tested
   Graph(size_t nodes,StringVector node_names,
         NumericMatrix adj,bool verbose=false); // tested
   

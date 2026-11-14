@@ -7,9 +7,10 @@
 #' @export
 
 snl <- function(data=NULL,true_dag=NULL,targets,
-                node_names=NULL,lmax=3,tol=0.01,mb_tol=0.05,
-                method="MMPC",test="testIndFisher",fo_list = NULL,                    
-                full_list = NULL,verbose = TRUE){
+                roots=NULL,node_names=NULL,lmax=3,
+                tol=0.01,mb_tol=0.05,method="MMPC",
+                test="testIndFisher",fo_list = NULL,                    
+                full_list = NULL, verbose = TRUE){
   
   if (lmax < 0){
     stop("Invalid lmax value")
@@ -23,21 +24,43 @@ snl <- function(data=NULL,true_dag=NULL,targets,
   data_means <- NA
   data_cov <- NA
   if (!is.null(data)){
-    if (is.data.frame(data)){
-      data <- as.matrix(data)
-    }
-    # Store data information
-    data_means <- colMeans(data)
-    data_cov <- stats::cov(data)
     
-    # Scale the data
-    data <- scale(data)
+    # Standardize the data (for only continuous data)
+    if(test == "testIndFisher")
+    {
+      if (is.data.frame(data)){
+        data <- as.matrix(data)
+      }
+      # Store data statistics
+      data_means <- colMeans(data)
+      data_cov <- stats::cov(data)
+      data <- scale(data)
+    }
+    else if (test == "gSquare")
+    {
+      # Columns can be numeric discrete or categorical 
+      # Not necessarily all are numeric, converting categorical to numeric
+      # Assuming no ordinal characteristics 
+      col_types <- sapply(data, class)
+      if (any(!col_types %in% c('factor','numeric','integer'))) {
+        stop("Columns are not either a factor or numeric discrete")
+      }
+      
+      factor_cols <- as.numeric(which(col_types == 'factor'))
+      data[factor_cols] <- lapply(data[factor_cols], function(x) as.numeric(x))
+      data <- as.matrix(data)
+      #get data stats after conversion to numeric
+      data_means <- colMeans(data)
+      data_cov <- stats::cov(data)
+      data <- data - min(data)
+    }
+    
   }
   mb_num_tests <- 0
   if (is.null(true_dag)){
     # Find Markov Blankets (mbEst.R)
-    result <- getAllMBs(targets,data,mb_tol,lmax,method,test,
-                        fo_list, full_list,verbose)
+    result <- getAllMBs(targets,roots=NULL,data,mb_tol,lmax,method,test,
+                        fo_list,full_list,verbose)
     mbList <- result$mb_list
     nodes_interest <- as.numeric(names(mbList))-1
     mb_num_tests <- result$num_tests

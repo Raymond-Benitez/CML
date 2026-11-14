@@ -13,7 +13,7 @@ Graph::Graph(size_t nodes,StringVector node_names,
 };
 
 // Initializes a complete graph without names
-Graph::Graph(size_t nodes,bool verbose) : 
+Graph::Graph(size_t nodes, bool verbose) : 
   verbose(verbose),m_p(nodes) {
   m_names = StringVector(nodes);
   amat = NumericMatrix(nodes);

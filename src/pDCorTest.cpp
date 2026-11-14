@@ -12,12 +12,12 @@ arma::vec matrix_to_string (arma::mat sep_vectors)
     double counter = 0;
     for(int j = 0; j < col_n; j++)
     {
-      counter = counter + sep_vectors(i,j) * pow(10,col_n - j - 1);
+      counter = counter + sep_vectors(i,j) * pow(10, col_n - j - 1);
       
     }
     con_string(i) = counter;
   }
-  return con_string;
+  return con_string; //this function probably doesn't work right with double digit entries. need integer based grouping method
 }
 
 // [[Rcpp::export]]
@@ -33,7 +33,7 @@ double get_G2_one(arma::vec A, arma::vec B, int tot_Au_size, int tot_Bu_size)
   int A_size = A.size();
   
   //Counting each combination
-  arma::mat O (tot_Au_size, tot_Bu_size);
+  arma::mat O (tot_Au_size, tot_Bu_size, arma::fill::zeros);
   
   for (int m = 0; m < Au_size; m ++)
   {
@@ -122,7 +122,7 @@ List condInttestdis(arma::mat df, const size_t &i,const size_t &j,
   arma::mat S_m(df.n_rows, k_size);
   
   arma::vec A_u = unique(A);
-  arma::vec B_u = unique(A);
+  arma::vec B_u = unique(B);
   
   int S_df = 1;
   
@@ -140,7 +140,7 @@ List condInttestdis(arma::mat df, const size_t &i,const size_t &j,
   
   //Calculating the relevant info
   double statistic = get_G2_all(A, B, S);
-  int dof = (A_u.size() - 1) * (B_u.size() - 1) * S_df;
+  int dof = (A_u.size() - 1) * (B_u.size() - 1) * S_df; 
   double cutoff = R::qchisq(1-signif_level,dof,true,false);
   bool accept_H0 = std::abs(statistic) <= cutoff;
   double pval = 1 - R::pchisq(statistic, dof, true,false);
