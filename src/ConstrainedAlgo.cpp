@@ -195,18 +195,18 @@ void ConstrainedAlgo::checkSeparation(int l,size_t i,size_t j,
       }
       else if (test == "gSquare"){
         
-       test_result = condInttestdis(df,neighborhood(i),neighborhood(j),
-                                 sep_arma,signif_level);
+       // test_result = condInttestdis(df,neighborhood(i),neighborhood(j),
+       //                           sep_arma,signif_level);
 
-        // TestResult g2_res = g2Test(Rcpp::wrap(df),neighborhood(i),neighborhood(j),
-        //                      dc,signif_level);
-        // //not clean but temporary and convenient to have the return list here
-        // bool accept_H0 = g2_res.pvalue >= signif_level;
-        // test_result = List::create(
-        //   _["result"] = accept_H0,
-        //   _["statistic"] = g2_res.stat,
-        //   _["pval"] = g2_res.pvalue
-        // );
+        TestResult g2_res = g2Test(Rcpp::wrap(df),neighborhood(i),neighborhood(j),
+                             dc,signif_level);
+        //not clean but temporary and convenient to have the return list here
+        bool accept_H0 = g2_res.pvalue >= signif_level;
+        test_result = List::create(
+          _["result"] = accept_H0,
+          _["statistic"] = g2_res.stat,
+          _["pval"] = g2_res.pvalue
+        );
       }
     }
     ++num_tests;
@@ -254,19 +254,19 @@ void ConstrainedAlgo::checkSeparation(int l,size_t i,size_t j,
         }
         else if (test == "gSquare"){
           //Add call to rfast Gsquare test
-         test_result = condInttestdis(df,neighborhood(i),neighborhood(j),
-                                      sep_arma,signif_level);
-          // std::vector<int> cs_vec = as<std::vector<int>>(sep);
-          // int ncs = cs_vec.size();
-          // TestResult g2_res = g2Test(Rcpp::wrap(df),neighborhood(i),neighborhood(j),
-          //                             cs_vec, ncs, dc,signif_level);
-          // //not clean but temporary and convenient to have the return list here
-          // bool accept_H0 = g2_res.pvalue >= signif_level;
-          // test_result = List::create(
-          //   _["result"] = accept_H0,
-          //   _["statistic"] = g2_res.stat,
-          //   _["pval"] = g2_res.pvalue
-          // );
+         // test_result = condInttestdis(df,neighborhood(i),neighborhood(j),
+         //                              sep_arma,signif_level);
+          std::vector<int> cs_vec = as<std::vector<int>>(sep);
+          int ncs = cs_vec.size();
+          TestResult g2_res = g2Test(Rcpp::wrap(df),neighborhood(i),neighborhood(j),
+                                      cs_vec, ncs, dc,signif_level);
+          //not clean but temporary and convenient to have the return list here
+          bool accept_H0 = g2_res.pvalue >= signif_level;
+          test_result = List::create(
+            _["result"] = accept_H0,
+            _["statistic"] = g2_res.stat,
+            _["pval"] = g2_res.pvalue
+          );
           
         }
       }
