@@ -226,6 +226,8 @@ captureSpouses <- function(params){
   params$spouse_mbs <- list()
   # Keep track of which pairs of nodes have been checked to avoid double checking
   pairs_checked <- matrix(0,nrow = p,ncol = p)
+  #Get dc input for gsquare rfast function
+  dc <- as.integer(apply(params$data, 2, function(x) length(unique(x))))
   
   # For each target, identify the P-C set and second-order nbrs
   for (target in params$targets){
@@ -249,7 +251,10 @@ captureSpouses <- function(params){
         }
         if (params$test == "gSquare")
         {
-          test <- condInttestdis(params$data,target-1,x-1,pc_set-1,params$threshold)
+         # test <- condInttestdis(params$data,target-1,x-1,pc_set-1,params$threshold)
+          #gsquare test from rfast
+          test <- g2Test_r(params$data, target-1,x-1,pc_set-1,length(pc_set),dc,params$threshold)
+          #(data, x,y,cs,ncs,dc,alpha)
         }
         
         params$spouses_num_tests <<- params$spouses_num_tests + 1

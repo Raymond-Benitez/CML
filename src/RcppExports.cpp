@@ -402,6 +402,23 @@ BEGIN_RCPP
     return rcpp_result_gen;
 END_RCPP
 }
+// g2Test_r
+List g2Test_r(const NumericMatrix& data, int x, int y, const std::vector<int>& cs, int ncs, const std::vector<int>& dc, const double& signif_level);
+RcppExport SEXP _CMLmod_g2Test_r(SEXP dataSEXP, SEXP xSEXP, SEXP ySEXP, SEXP csSEXP, SEXP ncsSEXP, SEXP dcSEXP, SEXP signif_levelSEXP) {
+BEGIN_RCPP
+    Rcpp::RObject rcpp_result_gen;
+    Rcpp::RNGScope rcpp_rngScope_gen;
+    Rcpp::traits::input_parameter< const NumericMatrix& >::type data(dataSEXP);
+    Rcpp::traits::input_parameter< int >::type x(xSEXP);
+    Rcpp::traits::input_parameter< int >::type y(ySEXP);
+    Rcpp::traits::input_parameter< const std::vector<int>& >::type cs(csSEXP);
+    Rcpp::traits::input_parameter< int >::type ncs(ncsSEXP);
+    Rcpp::traits::input_parameter< const std::vector<int>& >::type dc(dcSEXP);
+    Rcpp::traits::input_parameter< const double& >::type signif_level(signif_levelSEXP);
+    rcpp_result_gen = Rcpp::wrap(g2Test_r(data, x, y, cs, ncs, dc, signif_level));
+    return rcpp_result_gen;
+END_RCPP
+}
 // initializeCML
 void initializeCML(NumericMatrix td, arma::mat df, NumericVector t, NumericVector nodes_interest, StringVector names);
 RcppExport SEXP _CMLmod_initializeCML(SEXP tdSEXP, SEXP dfSEXP, SEXP tSEXP, SEXP nodes_interestSEXP, SEXP namesSEXP) {
@@ -1804,6 +1821,7 @@ static const R_CallMethodDef CallEntries[] = {
     {"_CMLmod_get_G2_one", (DL_FUNC) &_CMLmod_get_G2_one, 4},
     {"_CMLmod_get_G2_all", (DL_FUNC) &_CMLmod_get_G2_all, 3},
     {"_CMLmod_condInttestdis", (DL_FUNC) &_CMLmod_condInttestdis, 5},
+    {"_CMLmod_g2Test_r", (DL_FUNC) &_CMLmod_g2Test_r, 7},
     {"_CMLmod_initializeCML", (DL_FUNC) &_CMLmod_initializeCML, 5},
     {"_CMLmod_initializeCMLPop", (DL_FUNC) &_CMLmod_initializeCMLPop, 4},
     {"_CMLmod_getSizeCML", (DL_FUNC) &_CMLmod_getSizeCML, 5},

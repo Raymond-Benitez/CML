@@ -109,6 +109,10 @@ condInttestdis <- function(df, i, j, k, signif_level) {
     .Call(`_CMLmod_condInttestdis`, df, i, j, k, signif_level)
 }
 
+g2Test_r <- function(data, x, y, cs, ncs, dc, signif_level) {
+    .Call(`_CMLmod_g2Test_r`, data, x, y, cs, ncs, dc, signif_level)
+}
+
 initializeCML <- function(td, df, t, nodes_interest, names) {
     invisible(.Call(`_CMLmod_initializeCML`, td, df, t, nodes_interest, names))
 }

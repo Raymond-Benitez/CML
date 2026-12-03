@@ -435,7 +435,7 @@
     },
     {
         "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.cpp",
-        "file_last_write": 1788585292.0,
+        "file_last_write": 1796287150.0,
         "definitions": [
             {
                 "usr": "c:@S@ConstrainedAlgo@F@print_elements#",
@@ -443,7 +443,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "print_elements",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.cpp",
-                "line": 134,
+                "line": 141,
                 "column": 23,
                 "hidden": false
             },
@@ -453,7 +453,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "checkSeparation(int, size_t, size_t, Rcpp::NumericMatrix, bool)",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.cpp",
-                "line": 167,
+                "line": 174,
                 "column": 23,
                 "hidden": false
             },
@@ -463,7 +463,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "getVStructures",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.cpp",
-                "line": 287,
+                "line": 318,
                 "column": 22,
                 "hidden": false
             }
@@ -472,7 +472,7 @@
     },
     {
         "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-        "file_last_write": 1788571513.0,
+        "file_last_write": 1796283988.0,
         "definitions": [
             {
                 "usr": "c:@S@ConstrainedAlgo",
@@ -480,7 +480,7 @@
                 "parent_name": "",
                 "name": "ConstrainedAlgo",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 13,
+                "line": 14,
                 "column": 7,
                 "hidden": false
             },
@@ -490,7 +490,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "printAmat",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 36,
+                "line": 37,
                 "column": 8,
                 "hidden": false
             },
@@ -500,7 +500,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "getSize",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 38,
+                "line": 39,
                 "column": 10,
                 "hidden": false
             },
@@ -510,7 +510,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "getAmat",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 52,
+                "line": 53,
                 "column": 17,
                 "hidden": false
             },
@@ -520,7 +520,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "getSepSetList",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 53,
+                "line": 54,
                 "column": 8,
                 "hidden": false
             },
@@ -530,7 +530,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "getNumTests",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 54,
+                "line": 55,
                 "column": 10,
                 "hidden": false
             },
@@ -540,7 +540,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "getAdjacent(size_t)",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 55,
+                "line": 56,
                 "column": 17,
                 "hidden": false
             },
@@ -550,7 +550,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "isAdjacent(size_t, size_t)",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 56,
+                "line": 57,
                 "column": 8,
                 "hidden": false
             },
@@ -560,7 +560,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "getNeighborhood",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 57,
+                "line": 58,
                 "column": 17,
                 "hidden": false
             },
@@ -570,7 +570,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "getMostRecentPVal",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 58,
+                "line": 59,
                 "column": 10,
                 "hidden": false
             },
@@ -580,7 +580,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "getTotalTime",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 59,
+                "line": 60,
                 "column": 10,
                 "hidden": false
             },
@@ -590,7 +590,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "setAmat(Rcpp::NumericMatrix)",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 63,
+                "line": 64,
                 "column": 8,
                 "hidden": false
             },
@@ -600,7 +600,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "setS(size_t, size_t, Rcpp::NumericVector)",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 76,
+                "line": 77,
                 "column": 8,
                 "hidden": false
             },
@@ -610,7 +610,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "setNeighbors(Rcpp::NumericVector)",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 81,
+                "line": 82,
                 "column": 8,
                 "hidden": false
             },
@@ -620,7 +620,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "setVerboseTrue",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 91,
+                "line": 92,
                 "column": 8,
                 "hidden": false
             },
@@ -630,7 +630,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "getVerbose",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 96,
+                "line": 97,
                 "column": 8,
                 "hidden": false
             },
@@ -640,7 +640,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "silencer",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 129,
+                "line": 132,
                 "column": 8,
                 "hidden": false
             },
@@ -650,7 +650,7 @@
                 "parent_name": "ConstrainedAlgo",
                 "name": "removeSilencer",
                 "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/ConstrainedAlgo.h",
-                "line": 133,
+                "line": 136,
                 "column": 8,
                 "hidden": false
             }
@@ -2052,6 +2052,160 @@
         "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/pDCorTest.h",
         "file_last_write": 1794001709.0,
         "definitions": [],
+        "hidden": false
+    },
+    {
+        "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+        "file_last_write": 1796285709.0,
+        "definitions": [
+            {
+                "usr": "c:rfastG2.cpp@F@g2Statistic#*I#I#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "g2Statistic(int *, int, int)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 14,
+                "column": 15,
+                "hidden": false
+            },
+            {
+                "usr": "c:rfastG2.cpp@F@chi2Statistic#*I#I#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "chi2Statistic(int *, int, int)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 51,
+                "column": 15,
+                "hidden": false
+            },
+            {
+                "usr": "c:rfastG2.cpp@F@totalCounts#*I#I#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "totalCounts(int *, int, int)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 87,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:rfastG2.cpp@F@rowCounts#*I#I#I#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "rowCounts(int *, int, int, int *)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 102,
+                "column": 13,
+                "hidden": false
+            },
+            {
+                "usr": "c:rfastG2.cpp@F@colCounts#*I#I#I#S0_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "colCounts(int *, int, int, int *)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 114,
+                "column": 13,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@g2Test#&1I#I#I#S0_#&1d#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "g2Test(const Rcpp::NumericMatrix &, int, int, const int &, const double &)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 127,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@chi2Test#&I#I#I#*I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "chi2Test(Rcpp::NumericMatrix &, int, int, int *)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 152,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@g2Test#&1I#I#I#S0_#I#S0_#&1d#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "g2Test(const Rcpp::NumericMatrix &, int, int, const int &, int, const int &, const double &)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 170,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@chi2Test#&I#I#I#*I#I#S1_#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "chi2Test(Rcpp::NumericMatrix &, int, int, int *, int, int *)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 226,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@permG2Test#&I#I#I#*I#I#S1_#I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "permG2Test(Rcpp::NumericMatrix &, int, int, int *, int, int *, int)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 277,
+                "column": 12,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@randomContigencyTable#*I#*1I#S1_#1I#1I#*1d#S0_#1I#&I#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "randomContigencyTable(int *, const int *, const int *, const int, const int, const double *, int *, const int, int &)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 410,
+                "column": 6,
+                "hidden": false
+            },
+            {
+                "usr": "c:@F@g2Test_r#&1I#I#I#S0_#I#S0_#&1d#",
+                "kind": 6,
+                "parent_name": "",
+                "name": "g2Test_r(const Rcpp::NumericMatrix &, int, int, const int &, int, const int &, const double &)",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.cpp",
+                "line": 499,
+                "column": 6,
+                "hidden": false
+            }
+        ],
+        "hidden": false
+    },
+    {
+        "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.h",
+        "file_last_write": 1796285550.0,
+        "definitions": [
+            {
+                "usr": "c:rfastG2.h@307@macro@RFAST",
+                "kind": 9,
+                "parent_name": "",
+                "name": "RFAST",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.h",
+                "line": 16,
+                "column": 9,
+                "hidden": false
+            },
+            {
+                "usr": "c:@S@TestResult",
+                "kind": 2,
+                "parent_name": "",
+                "name": "TestResult",
+                "file": "D:/College/MS Thesis/RB-CML/CMLmod/src/rfastG2.h",
+                "line": 22,
+                "column": 7,
+                "hidden": false
+            }
+        ],
         "hidden": false
     },
     {

@@ -6,6 +6,7 @@
 #include "MBList.h"
 #include "pCorTest.h"
 #include "pDCorTest.h"
+#include "rfastG2.h"
 #include <map>
 
 using namespace Rcpp;
@@ -119,6 +120,8 @@ protected:
   arma::mat df;
   arma::mat R;
   std::vector<double> p_vals;
+//  size_t ncs;
+  std::vector<int> dc;
   double signif_level=0.01;
   // Assume we are using the sample algorithm unless no data is inputted
   bool pop = false;
